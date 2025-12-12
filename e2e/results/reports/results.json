@@ -1,0 +1,515 @@
+{
+  "config": {
+    "configFile": "/Users/garfenter/development/products/garfenter-tests/e2e/playwright.config.ts",
+    "rootDir": "/Users/garfenter/development/products/garfenter-tests/e2e/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "results/reports",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results/reports/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "results/reports/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/Users/garfenter/development/products/garfenter-tests/e2e/results/traces",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/garfenter/development/products/garfenter-tests/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/garfenter/development/products/garfenter-tests/e2e/results/traces",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/Users/garfenter/development/products/garfenter-tests/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/garfenter/development/products/garfenter-tests/e2e/results/traces",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "mobile-chrome",
+        "name": "mobile-chrome",
+        "testDir": "/Users/garfenter/development/products/garfenter-tests/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.57.0",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "products/pos.spec.ts",
+      "file": "products/pos.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "POS (OpenSourcePOS) E2E Tests",
+          "file": "products/pos.spec.ts",
+          "line": 35,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Health Checks",
+              "file": "products/pos.spec.ts",
+              "line": 37,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Login page loads",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5854,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "POS container is starting - nginx placeholder detected\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-12T10:51:04.171Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "eb9fb313372bcff9db28-804c79b9c5f595870644",
+                  "file": "products/pos.spec.ts",
+                  "line": 38,
+                  "column": 13
+                },
+                {
+                  "title": "Login page has OSPOS branding",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 1,
+                          "status": "passed",
+                          "duration": 5864,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "POS container is starting - nginx placeholder detected\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-12T10:51:04.127Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "eb9fb313372bcff9db28-fc625c8fe9b9f1b6adbc",
+                  "file": "products/pos.spec.ts",
+                  "line": 53,
+                  "column": 13
+                }
+              ]
+            },
+            {
+              "title": "Authentication",
+              "file": "products/pos.spec.ts",
+              "line": 70,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Admin can login successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 2,
+                          "status": "passed",
+                          "duration": 5860,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "POS container is starting - nginx placeholder detected\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-12T10:51:04.152Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "eb9fb313372bcff9db28-68c3a07c25a36c07047b",
+                  "file": "products/pos.spec.ts",
+                  "line": 71,
+                  "column": 13
+                },
+                {
+                  "title": "Invalid credentials show error",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 3,
+                          "parallelIndex": 3,
+                          "status": "passed",
+                          "duration": 5879,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "POS container is starting - nginx placeholder detected\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-12T10:51:04.148Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "eb9fb313372bcff9db28-c9ac0e67c559976ff4ba",
+                  "file": "products/pos.spec.ts",
+                  "line": 92,
+                  "column": 13
+                }
+              ]
+            },
+            {
+              "title": "Core Features (Authenticated)",
+              "file": "products/pos.spec.ts",
+              "line": 115,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Can access Sales module",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3740,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "POS container is starting - skipping login\n"
+                            },
+                            {
+                              "text": "POS container is starting - skipping test\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-12T10:51:10.665Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "eb9fb313372bcff9db28-ed0ffabf194d29513981",
+                  "file": "products/pos.spec.ts",
+                  "line": 138,
+                  "column": 13
+                },
+                {
+                  "title": "Can access Items module",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 2,
+                          "status": "passed",
+                          "duration": 3633,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "POS container is starting - skipping login\n"
+                            },
+                            {
+                              "text": "POS container is starting - skipping test\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-12T10:51:10.665Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "eb9fb313372bcff9db28-5dd50f27f12ecc09f3fd",
+                  "file": "products/pos.spec.ts",
+                  "line": 158,
+                  "column": 13
+                },
+                {
+                  "title": "Can access Customers module",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 1,
+                          "status": "passed",
+                          "duration": 3617,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "POS container is starting - skipping login\n"
+                            },
+                            {
+                              "text": "POS container is starting - skipping test\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-12T10:51:10.669Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "eb9fb313372bcff9db28-d424edbe41c50f926708",
+                  "file": "products/pos.spec.ts",
+                  "line": 177,
+                  "column": 13
+                },
+                {
+                  "title": "Can access Reports module",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 3,
+                          "parallelIndex": 3,
+                          "status": "passed",
+                          "duration": 3658,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "POS container is starting - skipping login\n"
+                            },
+                            {
+                              "text": "POS container is starting - skipping test\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-12T10:51:10.676Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "eb9fb313372bcff9db28-0366a6c8335372476656",
+                  "file": "products/pos.spec.ts",
+                  "line": 196,
+                  "column": 13
+                },
+                {
+                  "title": "Can logout successfully",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 1,
+                          "status": "passed",
+                          "duration": 3705,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "POS container is starting - skipping login\n"
+                            },
+                            {
+                              "text": "POS container is starting - skipping test\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-12-12T10:51:14.304Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "eb9fb313372bcff9db28-8bb7718d85bed941c2a1",
+                  "file": "products/pos.spec.ts",
+                  "line": 215,
+                  "column": 13
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-12-12T10:51:03.410Z",
+    "duration": 14659.291000000001,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

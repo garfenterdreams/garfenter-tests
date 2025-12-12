@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-11-25T16:13:58Z",
+  "product": "ospos",
+  "phase": "smoke",
+  "status": "fail",
+  "duration_seconds": 121,
+  "tests": [{"name":"compose_file_exists","status":"pass","duration":0}],
+  "errors": []
+}

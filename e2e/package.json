@@ -1,0 +1,39 @@
+{
+  "name": "garfenter-e2e",
+  "version": "1.0.0",
+  "description": "E2E tests for Garfenter Cloud platform - 11 products",
+  "scripts": {
+    "test": "playwright test",
+    "test:local": "BASE_URL=http://localhost playwright test",
+    "test:prod": "BASE_URL=https://garfenter.com playwright test",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:product": "playwright test --grep",
+    "test:health": "playwright test tests/health/",
+    "report": "playwright show-report results/reports",
+    "update-snapshots": "playwright test --update-snapshots",
+    "clean": "rm -rf results/ .auth/",
+    "install:browsers": "playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "dotenv": "^16.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "e2e",
+    "testing",
+    "playwright",
+    "garfenter",
+    "automation"
+  ],
+  "author": "Garfenter",
+  "license": "MIT"
+}

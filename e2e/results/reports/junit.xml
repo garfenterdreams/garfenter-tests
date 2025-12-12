@@ -1,0 +1,63 @@
+<testsuites id="" name="" tests="9" failures="0" skipped="0" errors="0" time="14.659291000000001">
+<testsuite name="products/pos.spec.ts" timestamp="2025-12-12T10:51:03.502Z" hostname="chromium" tests="9" failures="0" skipped="0" time="41.81" errors="0">
+<testcase name="POS (OpenSourcePOS) E2E Tests › Health Checks › Login page loads" classname="products/pos.spec.ts" time="5.854">
+<system-out>
+<![CDATA[POS container is starting - nginx placeholder detected
+]]>
+</system-out>
+</testcase>
+<testcase name="POS (OpenSourcePOS) E2E Tests › Health Checks › Login page has OSPOS branding" classname="products/pos.spec.ts" time="5.864">
+<system-out>
+<![CDATA[POS container is starting - nginx placeholder detected
+]]>
+</system-out>
+</testcase>
+<testcase name="POS (OpenSourcePOS) E2E Tests › Authentication › Admin can login successfully" classname="products/pos.spec.ts" time="5.86">
+<system-out>
+<![CDATA[POS container is starting - nginx placeholder detected
+]]>
+</system-out>
+</testcase>
+<testcase name="POS (OpenSourcePOS) E2E Tests › Authentication › Invalid credentials show error" classname="products/pos.spec.ts" time="5.879">
+<system-out>
+<![CDATA[POS container is starting - nginx placeholder detected
+]]>
+</system-out>
+</testcase>
+<testcase name="POS (OpenSourcePOS) E2E Tests › Core Features (Authenticated) › Can access Sales module" classname="products/pos.spec.ts" time="3.74">
+<system-out>
+<![CDATA[POS container is starting - skipping login
+POS container is starting - skipping test
+]]>
+</system-out>
+</testcase>
+<testcase name="POS (OpenSourcePOS) E2E Tests › Core Features (Authenticated) › Can access Items module" classname="products/pos.spec.ts" time="3.633">
+<system-out>
+<![CDATA[POS container is starting - skipping login
+POS container is starting - skipping test
+]]>
+</system-out>
+</testcase>
+<testcase name="POS (OpenSourcePOS) E2E Tests › Core Features (Authenticated) › Can access Customers module" classname="products/pos.spec.ts" time="3.617">
+<system-out>
+<![CDATA[POS container is starting - skipping login
+POS container is starting - skipping test
+]]>
+</system-out>
+</testcase>
+<testcase name="POS (OpenSourcePOS) E2E Tests › Core Features (Authenticated) › Can access Reports module" classname="products/pos.spec.ts" time="3.658">
+<system-out>
+<![CDATA[POS container is starting - skipping login
+POS container is starting - skipping test
+]]>
+</system-out>
+</testcase>
+<testcase name="POS (OpenSourcePOS) E2E Tests › Core Features (Authenticated) › Can logout successfully" classname="products/pos.spec.ts" time="3.705">
+<system-out>
+<![CDATA[POS container is starting - skipping login
+POS container is starting - skipping test
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
